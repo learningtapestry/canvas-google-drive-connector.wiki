@@ -44,8 +44,8 @@ all estimates here (in parenthesis) are rough guesses, so we can have an overall
 - [x] ~load lti app on canvas (2h)~
 - [x] ~have a simple initial lti service for MVP (2h)~
 - [x] ~have a root endpoint (1h)~
-- [x] setup repo and bootstrap app (config linters, hooks, test suite, CI, etc) (4h)
-- [x] manage consumer key/secret (6h)
+- [x] ~setup repo and bootstrap app (config linters, hooks, test suite, CI, etc) (4h)~
+- [x] ~manage consumer key/secret (6h)~
 - [ ] auhtorize LTI requests (6h)
 - [x] ~handle launch url (2h)~
 - [ ] oauth with google (6h)
