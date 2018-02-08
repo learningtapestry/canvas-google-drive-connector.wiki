@@ -46,7 +46,7 @@ all estimates here (in parenthesis) are rough guesses, so we can have an overall
 - [x] ~have a root endpoint (1h)~
 - [x] ~setup repo and bootstrap app (config linters, hooks, test suite, CI, etc) (4h)~
 - [x] ~manage consumer key/secret (6h)~
-- [ ] auhtorize LTI requests (6h)
+- [x] ~auhtorize LTI requests (6h)~
 - [x] ~handle launch url (2h)~
 - [ ] oauth with google (6h)
 - [ ] render navigation frame (12h)
