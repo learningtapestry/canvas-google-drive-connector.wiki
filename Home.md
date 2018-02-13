@@ -48,7 +48,7 @@ all estimates here (in parenthesis) are rough guesses, so we can have an overall
 - [x] ~manage consumer key/secret (6h)~
 - [x] ~auhtorize LTI requests (6h)~
 - [x] ~handle launch url (2h)~
-- [ ] oauth with google (6h)
+- [x] ~oauth with google (6h)~
 - [ ] render navigation frame (12h)
 - [ ] link file (4h)
 - [ ] embed file (8h)
