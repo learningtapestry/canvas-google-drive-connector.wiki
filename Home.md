@@ -50,9 +50,9 @@ all estimates here (in parenthesis) are rough guesses, so we can have an overall
 - [x] ~handle launch url (2h)~
 - [x] ~oauth with google (6h)~
 - [x] ~render navigation frame (12h)~
-- [ ] link file (4h)
+- [x] ~editor button (6h)~
+- [x] ~link file (4h)~
 - [ ] embed file (8h)
-- [ ] editor button (6h)
 - [ ] handle assignments (8h)
 - [ ] tests (12h)
 - [ ] documentation (6h)
