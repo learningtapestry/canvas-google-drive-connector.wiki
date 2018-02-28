@@ -54,7 +54,7 @@ all estimates here (in parenthesis) are rough guesses, so we can have an overall
 - [x] ~link file (4h)~
 - [x] ~embed file (8h)~
 - [ ] handle assignments (8h)
-- [ ] tests (12h)
+- [x] ~tests (12h)~
 - [ ] documentation (6h)
     
 ----
