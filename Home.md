@@ -53,7 +53,7 @@ all estimates here (in parenthesis) are rough guesses, so we can have an overall
 - [x] ~editor button (6h)~
 - [x] ~link file (4h)~
 - [x] ~embed file (8h)~
-- [ ] handle assignments (8h)
+- [x] handle assignments (8h)
 - [x] ~tests (12h)~
 - [ ] documentation (6h)
     
