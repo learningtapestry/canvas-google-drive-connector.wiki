@@ -23,9 +23,13 @@ You will need to add the client ID and Secret that are created in this process a
 ## Configuring in Canvas
 The Google Drive Connector is implemented as an [LTI Application](https://www.imsglobal.org/activity/learning-tools-interoperability). From the Admin menu, click `settings` then find the tab labeled `Apps`. Then click the button labeled `+App`
 
+
+
+Change the dropdown for `Configuration Type` to `By XML`. 
+
 Give your app a descriptive name (such as `Canvas Google Drive Connector`) that will distinguish it from other Apps you may use.
 
-Now change the dropdown for `Configuration Type` to `Paste XML`. Now open a browser pointing to where you deployed the app. If your app hostname is `https://canvas-gdrive-connector.example.com/`, go to `https://canvas-gdrive-connector.example.com/config.xml`. Copy the XML that is returned into the `XML Configuration` field. 
+If your app hostname is `https://canvas-gdrive-connector.example.com/`, put `https://canvas-gdrive-connector.example.com/config.xml`in the the `Config URL` field. 
 
 Paste the Client ID that you got from the Google Drive API configuration into the `Consumer Key` field and the Client Secret from Google Drive into the `Consumer Secret` field.
 
