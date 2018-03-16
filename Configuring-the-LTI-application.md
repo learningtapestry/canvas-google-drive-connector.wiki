@@ -25,7 +25,7 @@ The Google Drive Connector is implemented as an [LTI Application](https://www.im
 
 
 
-Change the dropdown for `Configuration Type` to `By XML`. 
+Change the dropdown for `Configuration Type` to `By URL`. 
 
 Give your app a descriptive name (such as `Canvas Google Drive Connector`) that will distinguish it from other Apps you may use.
 
