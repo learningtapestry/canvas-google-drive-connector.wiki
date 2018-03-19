@@ -56,7 +56,7 @@ all estimates here (in parenthesis) are rough guesses, so we can have an overall
 - [x] handle assignments (8h)
 - [x] ~tests (12h)~
 - [x] ~search (6h)~
-- [ ] documentation (6h)
+- [x] ~documentation (6h)~
     
 ----
     
